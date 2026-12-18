@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tinyfish",
+  "displayName": "TinyFish",
+  "version": "1.0.0",
+  "description": "Live web infrastructure for Antigravity via TinyFish's hosted MCP server: free web search and JS-rendered page fetching, multi-step browser automation, saved login profiles, page monitors, and remote CDP browser sessions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use TinyFish to search for this week's top AI engineering releases and summarize the top 3 with links",
+    "Fetch the pricing pages of three competitors in parallel and build a clean feature comparison table",
+    "Automate a multi-step browser task on a website and extract the results as structured JSON"
+  ],
+  "author": {
+    "name": "sunil-vaishnavv",
+    "url": "https://github.com/sunil-vaishnavv"
+  },
+  "homepage": "https://docs.tinyfish.ai/mcp-integration",
+  "repository": "https://github.com/sunil-vaishnavv/tinyfish-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "tinyfish",
+    "web-search",
+    "web-scraping",
+    "browser-automation",
+    "web-agent",
+    "data-extraction",
+    "monitoring",
+    "mcp"
+  ]
+}
